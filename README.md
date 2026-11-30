@@ -12,7 +12,7 @@ You're running an autonomous agent or a webhook server in a container. It crashe
 
 ```bash
 # From GitHub (recommended -- not yet on PyPI)
-pip install https://github.com/hussain-alsaibai/tiny-supervisor.git
+pip install git+https://github.com/hussain-alsaibai/tiny-supervisor.git
 ```
 
 Or just copy `tiny_supervisor.py` into your project - it has **zero dependencies**.
